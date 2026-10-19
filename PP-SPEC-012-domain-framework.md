@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-012  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
@@ -20,7 +20,7 @@ This specification defines the ten domains of the Proof Protocol™ Domain Frame
 
 ## Status of This Document
 
-Published specification of the Proof Protocol™. CC BY 4.0 - attribution to Craig Ellrod required.
+Published specification of the Proof Protocol™. Apache License 2.0 - attribution to Craig Ellrod required.
 
 ---
 
@@ -237,4 +237,4 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Ellrod required.*
