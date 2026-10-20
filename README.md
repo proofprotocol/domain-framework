@@ -25,7 +25,7 @@ This specification defines the ten domains of the Proof Protocol™ Domain Frame
 
 ## Status of This Document
 
-Published specification of the Proof Protocol™. Apache License 2.0 - attribution to Craig Ellrod / Nebulonium, Inc. required.
+Published specification of the Proof Protocol™. Apache License 2.0 - attribution to Craig Thomas Ellrod required.
 
 ---
 
@@ -129,7 +129,7 @@ Efficacy is the domain no other published standard defines as of 2026-07-14. It 
 
 **Definition:** Independently verifiable proof that the proof artifact is self-contained, independently verifiable without access to proprietary infrastructure, and portable across vendors, platforms, and jurisdictions.
 
-**Why it matters:** A ProofBundle™ is verifiable offline. No ProofRegister™ access required. No HACKERverse account required. No vendor relationship required. This is the property that makes ProofStamp™ certification meaningful to a regulator, insurer, or court - they do not need to trust the infrastructure. They need to verify the bundle.
+**Why it matters:** A ProofBundle™ is verifiable offline. No ProofRegister™ access required. No issuer account required. No vendor relationship required. This is the property that makes ProofStamp™ certification meaningful to a regulator, insurer, or court - they do not need to trust the infrastructure. They need to verify the bundle.
 
 **Key mechanism:** PP-SPEC-003 defines the ProofBundle™ format as a self-contained artifact. All verification inputs - NIST Beacon pulse, commitment hash, witness attestation, execution records - are embedded in the bundle.
 
@@ -236,10 +236,10 @@ The frameworks name the categories. The Proof Protocol™ proves them.
 
 ## 6. Authors
 
-Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-14
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
